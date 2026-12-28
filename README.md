@@ -2,7 +2,7 @@
 
 I build software from events. Zurich.
 
-Everything here is a hobby. I like to try out new technology, lately a lot of AI, and some of it gets a bit out of hand. Nothing is for sale.
+Everything here is a hobby. I like to try out new technology, lately a lot of AI.
 
 **Current state**, projected from the log below:
 
