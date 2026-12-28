@@ -1,44 +1,27 @@
-# 👋 Hi, I'm Sebastian Bortz
+### Sebastian Bortz
 
-## About me
+I build software from events. Zurich.
 
-I'm **Sebastian Bortz**, a Senior Fullstack Engineer. I focus on sustainable software architectures and apply collaborative modeling methods like **Event Modeling** to make complex systems understandable through events.
+```
+ #  when     event                   what
+ 1  2017-04  ToolPublished           WinStoreSubmissionTool
+ 2  2018-01  TransactionHandmade     bitcoin-tx-creatr
+ 3  2019-11  TodoAppOverengineered   TodoAppDdd
+ 4  2024-12  BookImplemented         understanding-eventsourcing-dotnet
+ 5  2025-09  DatabaseReinvented      worlds-simplest-db
+ 6  2025-12  GiraffeBorn             giraflow
+ 7  2026-02  StreamsAbolished        boundlessdb
+ 8  2026-12  RemoteRescued           harmony-hub-rescue
+ 9  2026-12  SofaOpenSourced         achtzig
+```
 
-**Skills:** C# / .NET (18+ years) • Angular 20 • TypeScript • Event Modeling • Event Sourcing • CQRS • Domain-Driven Design • Vertical Slice Architecture • Clean Architecture • MS SQL • Azure • Entity Framework
+**Current state**, projected from the above:
 
----
+- [Giraflow](https://giraflow.dev) · Talk about your system, watch the model take shape.
+- [BoundlessDB](https://boundlessdb.dev) · An event store without streams.
+- [Achtzig](https://achtzig.ch) · A sofa you can fork.
+- [Harmony Hub Rescue](https://github.com/SBortz/harmony-hub-rescue) · Keeps old remotes alive.
+- [Understanding Event Sourcing](https://github.com/SBortz/understanding-eventsourcing-dotnet) · The book, in .NET.
+- [Abfahrtsmonitor](https://abfahrtsmonitor.ch) · Every Swiss departure board.
 
-## 📂 Projects
-
-### 🦒 Giraflow
-
-**[Giraflow](https://giraflow.dev)** – Event Modeling as Code. A human-readable JSON format for designing event-driven systems, with interactive visualization including Timeline, Slice, and Table views. Export to PowerPoint, SVG, and draw.io.
-
-### 🗃️ Boundless
-
-**[Boundless](https://boundlessdb.dev)** – A DCB-inspired Event Store for TypeScript. Features config-based consistency keys, HMAC-signed tokens for conflict detection, and runs embedded with SQLite or in the browser via sql.js.
-
-### 🗄️ Worlds Simplest Db
-
-**[Worlds Simplest Db](https://github.com/SBortz/worlds-simplest-db)** – An educational journey through database evolution, demonstrating how databases work under the hood. Four progressively optimized versions (V1: text-based append-only, V2: binary format, V3: in-memory index, V4: SSTable-based LSM-tree) showcase the fundamental trade-offs between write and read performance, from O(1) writes with O(n) reads to modern architectures used in LevelDB and RocksDB. 
-
-### 📚 Event Sourcing Sample
-
-**[Event Sourcing Sample](https://github.com/SBortz/understanding-eventsourcing-dotnet)** – An exploration of different approaches to implementing the Event Model from Martin Dilger's book "Understanding Event Sourcing" using .NET. Comparative study showcasing multiple implementation approaches including Event Sourcing with Aggregate and the Decider Model.
-
-### 🚂 Abfahrtsmonitor.ch
-
-**[Abfahrtsmonitor.ch](https://abfahrtsmonitor.ch)** – Live departure monitor for stops and stations in Switzerland, similar to the large departure boards at train stations. 
-
-### 🧪 .NET Training
-
-**[.NET Training](https://github.com/SBortz/dotnet-training)** – A collection of .NET training examples and experiments exploring fundamental C# concepts. Includes practical examples covering equality comparison (`==`, `.Equals()`, `ReferenceEquals()`), binary operations, collections, sorting, and memory management, demonstrating the nuances and behaviors of different .NET types and patterns.
-
----
-
-## 📝 Blog Posts
-
-- [Event Modeling Cheatsheet](https://eventmodeling.org/posts/event-modeling-cheatsheet/)
-- [Using Event Modeling Without Event Sourcing](https://medium.com/@sebastianbortz/using-eventmodeling-without-eventsourcing-f09b3cfaba00)
-
----
+I wrote the [Event Modeling Cheat Sheet](https://eventmodeling.org/posts/event-modeling-cheatsheet/) and started the [Event Modeling meetup](https://www.meetup.com/event-modelling-zurich/) in Zurich.
