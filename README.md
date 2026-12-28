@@ -2,6 +2,8 @@
 
 I build software from events. Zurich.
 
+Everything here is a hobby. I like to try out new technology, lately a lot of AI, and some of it gets a bit out of hand. Nothing is for sale.
+
 **Current state**, projected from the log below:
 
 - [Giraflow](https://giraflow.dev) · Talk about your system, watch the model take shape.
